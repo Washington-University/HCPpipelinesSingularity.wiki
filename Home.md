@@ -1,0 +1,17 @@
+Welcome to the HCPpipelinesSingularity wiki!
+
+To install singularity
+
+yum groupinstall "Development Tools"
+yum install libarchive-devel
+
+wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
+tar xvf singularity-2.5.2.tar.gz
+cd singularity-2.5.2
+./configure --prefix=/root/Downloads/singularity
+make
+make install
+
+Build a singularity container
+singularity build singularity.simg singularity_recipe_file
+singularity build singularity.simg HCPprocessPipelines
