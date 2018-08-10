@@ -17,22 +17,25 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 ## Debian, Ubuntu
 
 ```
+sudo apt-get install build-essential git
 git clone https://github.com/singularityware/singularity.git
 cd singularity
-
-
+./autogen.sh
+./configure --prefix=/usr/local
+make
+sudo make install
 ```
 
 
 
 ## Fedora, Red Hat, CentOS
 
+```
+sudo yum groupinstall "Development Tools"
+sudo yum install libarchive-devel
+sudo yum install git
+```
 
-
-To install singularity
-
-yum groupinstall "Development Tools"
-yum install libarchive-devel
 
 wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
 tar xvf singularity-2.5.2.tar.gz
