@@ -16,6 +16,14 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 ## Debian, Ubuntu
 
+```
+git clone https://github.com/singularityware/singularity.git
+cd singularity
+
+
+```
+
+
 
 ## Fedora, Red Hat, CentOS
 
