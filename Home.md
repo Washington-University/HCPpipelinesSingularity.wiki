@@ -9,7 +9,7 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 # Table of Contents
 
-* [Installing Singularity](#install)
+* [Installing Singularity](#installing-singularity)
 
 # Installing Singularity
 
