@@ -18,15 +18,23 @@ See [Singularity Quick Start Installation][SingularityQuickStartInstallation] fo
 ## Debian, Ubuntu
 
 ```
-sudo apt-get install build-essential git
+sudo apt-get install build-essential
 
-git clone https://github.com/singularityware/singularity.git
+wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
+tar xvf singularity-2.5.2.tar.gz
 
-cd singularity
+cd singularity-2.5.2
 ./autogen.sh
 ./configure --prefix=/usr/local
 make
 sudo make install
+
+which singularity
+/usr/local/bin/singularity
+
+
+singularity --version
+2.5.2-dist
 ```
 
 ## Fedora, Red Hat, CentOS
@@ -34,16 +42,21 @@ sudo make install
 ```
 sudo yum groupinstall "Development Tools"
 sudo yum install libarchive-devel
-sudo yum install git
 
-git clone https://github.com/singularityware/singularity.git
+wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
+tar xvf singularity-2.5.2.tar.gz
 
-cd singularity
+cd singularity-2.5.2
 ./autogen.sh
 ./configure --prefix=/usr/local
 make
 sudo make install
 
+which singularity
+/usr/local/bin/singularity
+
+singularity --version
+2.5.2-dist
 ```
 
 
