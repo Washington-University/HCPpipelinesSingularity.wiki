@@ -11,11 +11,8 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 * [Installing Singularity](#install)
 
-
------
-<a id=install>
 # Installing Singularity
-</a>
+
 
 ## Debian, Ubuntu
 
