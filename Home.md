@@ -1,4 +1,28 @@
-Welcome to the HCPpipelinesSingularity wiki!
+
+Welcome to the [Washington University][WUSTL] [CCF][CCF] [HCP Pipelines Singularity][HCPpipelinesSingularity] wiki!
+
+The [HCP Pipelines Singularity][HCPpipelinesSingularity] repository is for files to help run the [HCP Pipelines][HCPpipelines] using [Singularity][Singularity].
+
+This is the place for documentation for using the [HCP Pipelines Singularity][HCPpipelinesSingularity] repository.
+
+[Singularity][Singularity] is a container platform specifically designed for scientific and high performance computing (HPC) use cases.  
+
+# Table of Contents
+
+* [Installing Singularity](#install)
+
+
+-----
+<a id=install>
+# Installing Singularity
+</a>
+
+## Debian, Ubuntu
+
+
+## Fedora, Red Hat, CentOS
+
+
 
 To install singularity
 
@@ -15,3 +39,12 @@ make install
 Build a singularity container
 singularity build singularity.simg singularity_recipe_file
 singularity build singularity.simg HCPprocessPipelines
+
+
+
+<!-- References -->
+[WUSTL]: http://www.wustl.edu
+[CCF]: http://www.humanconnectome.org
+[HCPpipelinesSingularity]: https://github.com/Washington-University/PipelinesSingularity
+[HCPpipelines]: https://github.com/Washington-University/HCPpipelines
+[Singularity]: https://www.sylabs.io/docs
