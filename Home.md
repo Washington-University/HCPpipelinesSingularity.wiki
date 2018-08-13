@@ -62,11 +62,12 @@ $ singularity --version
 ```
 
 Back to [Table of Contents](#table-of-contents)
+
 # Getting the HCP Pipelines Singularity repository
 
 ## Using Git
 
-If you have [`git`](https://git-scm.com) installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
+If you have [`git`][git] installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
 
 ```
 git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
@@ -74,8 +75,8 @@ git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
 
 ## Using wget
 
-Using the following technique will get you a copy of the current latest code in the `master` branch of the repository, but will not allow you to
-actually interact with the repository via `git`.
+If you do not have or do not care to use [`git`][git], then you can use the following technique to get a copy of the current latest code in the `master` branch of the repository. This will not allow
+you to interact with the repository (e.g. check out branches, make and commit modifications, etc.) via `git`.
 
 ```
 $ wget https://github.com/Washington-University/HCPpipelinesSingularity/archive/master.tar.gz
@@ -93,6 +94,7 @@ $ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
 ```
 
 Back to [Table of Contents](#table-of-contents)
+
 # Building a Singularity Image file to Run HCP Pipelines
 
 ```
@@ -102,6 +104,7 @@ $ singularity build HCPprocessPipelines.img HCPprocessPipelines
 ```
 
 Back to [Table of Contents](#table-of-contents)
+
 <!-- References -->
 [WUSTL]: http://www.wustl.edu
 [CCF]: http://www.humanconnectome.org
@@ -109,3 +112,4 @@ Back to [Table of Contents](#table-of-contents)
 [HCPpipelines]: https://github.com/Washington-University/HCPpipelines
 [Singularity]: https://www.sylabs.io/docs
 [SingularityQuickStartInstallation]: https://www.sylabs.io/guides/2.5.1/user-guide
+[git]: https://git-scm.com
