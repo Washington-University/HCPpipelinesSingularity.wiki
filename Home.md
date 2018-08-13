@@ -79,8 +79,8 @@ Using the following technique will get you a copy of the current latest code in 
 actually interact with the repository via `git`.
 
 ```
-wget https://github.com/Washington-University/HCPpipelinesSingularity/archive/master.tar.gz
-tar xvf master.tar.gz
+$ wget https://github.com/Washington-University/HCPpipelinesSingularity/archive/master.tar.gz
+$ tar xvf master.tar.gz
 HCPpipelinesSingularity-master/
 HCPpipelinesSingularity-master/.gitignore
 HCPpipelinesSingularity-master/HCPprocessPipelines
@@ -89,25 +89,22 @@ HCPpipelinesSingularity-master/README.md
 HCPpipelinesSingularity-master/product.txt
 HCPpipelinesSingularity-master/show_version
 HCPpipelinesSingularity-master/version.txt
-[tbb@leopardws01 tmp2]$
 
+$ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
+```
 
+# Building a Singularity Image file to Run HCP Pipelines
+Back to [Table of Contents](#table-of-contents)
 
+```
+$ cd HCPpipelinesSingularity
+$ singularity build HCPprocessPipelines.img HCPprocessPipelines
 
 ```
 
 
 
-# Building a Singularity Image file to Run HCP Pipelines
-Back to [Table of Contents](#table-of-contents)
 
-
-
-
-
-Build a singularity container
-singularity build singularity.simg singularity_recipe_file
-singularity build singularity.simg HCPprocessPipelines
 
 
 
