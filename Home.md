@@ -101,14 +101,6 @@ $ singularity build HCPprocessPipelines.img HCPprocessPipelines
 
 ```
 
-
-hello
-
-
-```
-
-
-
 Back to [Table of Contents](#table-of-contents)
 <!-- References -->
 [WUSTL]: http://www.wustl.edu
