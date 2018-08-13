@@ -14,52 +14,50 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 
 # Installing Singularity
+Back to [Table of Contents](#table-of-contents)
 
 See [Singularity Quick Start Installation][SingularityQuickStartInstallation] for further information.
-
-Back to [Table of Contents](#table-of-contents)
 
 ## Debian, Ubuntu
 
 ```
 sudo apt-get install build-essential
 
-wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
-tar xvf singularity-2.5.2.tar.gz
+$ wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
+$ tar xvf singularity-2.5.2.tar.gz
 
-cd singularity-2.5.2
-./autogen.sh
-./configure --prefix=/usr/local
-make
-sudo make install
+$ cd singularity-2.5.2
+$ ./autogen.sh
+$ ./configure --prefix=/usr/local
+$ make
+$ sudo make install
 
-which singularity
+$ which singularity
 /usr/local/bin/singularity
 
-
-singularity --version
+$ singularity --version
 2.5.2-dist
 ```
 
 ## Fedora, Red Hat, CentOS
 
 ```
-sudo yum groupinstall "Development Tools"
-sudo yum install libarchive-devel
+$ sudo yum groupinstall "Development Tools"
+$ sudo yum install libarchive-devel
 
-wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
-tar xvf singularity-2.5.2.tar.gz
+$ wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
+$ tar xvf singularity-2.5.2.tar.gz
 
-cd singularity-2.5.2
-./autogen.sh
-./configure --prefix=/usr/local
-make
-sudo make install
+$ cd singularity-2.5.2
+$ ./autogen.sh
+$ ./configure --prefix=/usr/local
+$ make
+$ sudo make install
 
-which singularity
+$ which singularity
 /usr/local/bin/singularity
 
-singularity --version
+$ singularity --version
 2.5.2-dist
 ```
 
@@ -68,10 +66,33 @@ Back to [Table of Contents](#table-of-contents)
 
 ## Using Git
 
-If you have git installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
+If you have [`git`](https://git-scm.com) installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
 
 ```
 git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
+```
+
+## Using wget
+
+Using the following technique will get you a copy of the current latest code in the `master` branch of the repository, but will not allow you to
+actually interact with the repository via `git`.
+
+```
+wget https://github.com/Washington-University/HCPpipelinesSingularity/archive/master.tar.gz
+tar xvf master.tar.gz
+HCPpipelinesSingularity-master/
+HCPpipelinesSingularity-master/.gitignore
+HCPpipelinesSingularity-master/HCPprocessPipelines
+HCPpipelinesSingularity-master/LICENSE.md
+HCPpipelinesSingularity-master/README.md
+HCPpipelinesSingularity-master/product.txt
+HCPpipelinesSingularity-master/show_version
+HCPpipelinesSingularity-master/version.txt
+[tbb@leopardws01 tmp2]$
+
+
+
+
 ```
 
 
