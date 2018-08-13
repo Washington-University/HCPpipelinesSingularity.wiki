@@ -14,7 +14,7 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 * [Building a Singularity Image file to Run HCP Pipelines](#building-a-singularity-image-file-to-run-hcp-pipelines)
 
 
-# Installing Singularity
+# 1. Installing Singularity
 
 See [Singularity Quick Start Installation][SingularityQuickStartInstallation] for further information.
 
@@ -63,7 +63,7 @@ $ singularity --version
 
 Back to [Table of Contents](#table-of-contents)
 
-# Getting the HCP Pipelines Singularity repository
+# 2. Getting the HCP Pipelines Singularity repository
 
 ## Using Git
 
