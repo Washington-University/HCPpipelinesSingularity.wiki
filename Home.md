@@ -11,6 +11,7 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 * [Installing Singularity](#installing-singularity)
 * [Getting the HCP Pipelines Singularity repository](#getting-the-hcp-pipelines-singularity-repository)
+* [Building a Singularity Image file to Run HCP Pipelines](#building-a-singularity-image-file-to-run-hcp-pipelines)
 
 
 # Installing Singularity
@@ -97,10 +98,8 @@ HCPpipelinesSingularity-master/version.txt
 
 
 
-# Building a Singularity Image file to run
+# Building a Singularity Image file to Run HCP Pipelines
 Back to [Table of Contents](#table-of-contents)
-
-
 
 
 
