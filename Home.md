@@ -15,7 +15,6 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 
 # Installing Singularity
-Back to [Table of Contents](#table-of-contents)
 
 See [Singularity Quick Start Installation][SingularityQuickStartInstallation] for further information.
 
@@ -62,8 +61,8 @@ $ singularity --version
 2.5.2-dist
 ```
 
-# Getting the HCP Pipelines Singularity repository
 Back to [Table of Contents](#table-of-contents)
+# Getting the HCP Pipelines Singularity repository
 
 ## Using Git
 
@@ -93,8 +92,8 @@ HCPpipelinesSingularity-master/version.txt
 $ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
 ```
 
-# Building a Singularity Image file to Run HCP Pipelines
 Back to [Table of Contents](#table-of-contents)
+# Building a Singularity Image file to Run HCP Pipelines
 
 ```
 $ cd HCPpipelinesSingularity
@@ -103,11 +102,14 @@ $ singularity build HCPprocessPipelines.img HCPprocessPipelines
 ```
 
 
+hello
+
+
+```
 
 
 
-
-
+Back to [Table of Contents](#table-of-contents)
 <!-- References -->
 [WUSTL]: http://www.wustl.edu
 [CCF]: http://www.humanconnectome.org
