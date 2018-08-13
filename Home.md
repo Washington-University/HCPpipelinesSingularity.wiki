@@ -114,7 +114,7 @@ singularity build singularity.simg HCPprocessPipelines
 <!-- References -->
 [WUSTL]: http://www.wustl.edu
 [CCF]: http://www.humanconnectome.org
-[HCPpipelinesSingularity]: https://github.com/Washington-University/PipelinesSingularity
+[HCPpipelinesSingularity]: https://github.com/Washington-University/HCPpipelinesSingularity
 [HCPpipelines]: https://github.com/Washington-University/HCPpipelines
 [Singularity]: https://www.sylabs.io/docs
 [SingularityQuickStartInstallation]: https://www.sylabs.io/guides/2.5.1/user-guide
