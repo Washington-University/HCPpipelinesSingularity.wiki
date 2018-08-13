@@ -9,16 +9,16 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 # Table of Contents
 
-* [Installing Singularity](#installing-singularity)
-* [Getting the HCP Pipelines Singularity repository](#getting-the-hcp-pipelines-singularity-repository)
-* [Building a Singularity Image file to Run HCP Pipelines](#building-a-singularity-image-file-to-run-hcp-pipelines)
+* [Installing Singularity](#1-installing-singularity)
+* [Getting the HCP Pipelines Singularity repository](#2-getting-the-hcp-pipelines-singularity-repository)
+* [Building a Singularity Image file to Run HCP Pipelines](#3-building-a-singularity-image-file-to-run-hcp-pipelines)
 
 
 # 1. Installing Singularity
 
 See [Singularity Quick Start Installation][SingularityQuickStartInstallation] for further information.
 
-## Debian, Ubuntu
+## 1a. Debian, Ubuntu
 
 ```
 sudo apt-get install build-essential
@@ -39,7 +39,7 @@ $ singularity --version
 2.5.2-dist
 ```
 
-## Fedora, Red Hat, CentOS
+## 1b. Fedora, Red Hat, CentOS
 
 ```
 $ sudo yum groupinstall "Development Tools"
@@ -65,7 +65,7 @@ Back to [Table of Contents](#table-of-contents)
 
 # 2. Getting the HCP Pipelines Singularity repository
 
-## Using Git
+## 2a. Using Git
 
 If you have [`git`][git] installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
 
@@ -73,7 +73,7 @@ If you have [`git`][git] installed on your system, you can simply clone the [HCP
 git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
 ```
 
-## Using wget
+## 2b. Using `wget`
 
 If you do not have or do not care to use [`git`][git], then you can use the following technique to get a copy of the current latest code in the `master` branch of the repository. This will not allow
 you to interact with the repository (e.g. check out branches, make and commit modifications, etc.) via `git`.
@@ -95,7 +95,7 @@ $ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
 
 Back to [Table of Contents](#table-of-contents)
 
-# Building a Singularity Image file to Run HCP Pipelines
+# 3. Building a Singularity Image file to Run HCP Pipelines
 
 ```
 $ cd HCPpipelinesSingularity
