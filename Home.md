@@ -17,6 +17,8 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 See [Singularity Quick Start Installation][SingularityQuickStartInstallation] for further information.
 
+Back to [Table of Contents](#table-of-contents)
+
 ## Debian, Ubuntu
 
 ```
@@ -61,9 +63,10 @@ singularity --version
 2.5.2-dist
 ```
 
-## Getting the HCP Pipelines Singularity repository
+# Getting the HCP Pipelines Singularity repository
+Back to [Table of Contents](#table-of-contents)
 
-### Using Git
+## Using Git
 
 If you have git installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
 
@@ -73,7 +76,8 @@ git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
 
 
 
-## Building a Singularity Image file to run
+# Building a Singularity Image file to run
+Back to [Table of Contents](#table-of-contents)
 
 
 
