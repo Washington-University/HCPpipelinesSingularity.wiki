@@ -10,6 +10,8 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 # Table of Contents
 
 * [Installing Singularity](#installing-singularity)
+* [Getting the HCP Pipelines Singularity repository](#getting-the-hcp-pipelines-singularity-repository)
+
 
 # Installing Singularity
 
@@ -58,6 +60,22 @@ which singularity
 singularity --version
 2.5.2-dist
 ```
+
+## Getting the HCP Pipelines Singularity repository
+
+### Using Git
+
+If you have git installed on your system, you can simply clone the [HCP Pipelines Singulary][HCPpipelinesSingularity] repository as follows:
+
+```
+git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
+```
+
+
+
+## Building a Singularity Image file to run
+
+
 
 
 
