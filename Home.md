@@ -11,7 +11,8 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 * [Installing Singularity](#1-installing-singularity)
 * [Getting the HCP Pipelines Singularity repository](#2-getting-the-hcp-pipelines-singularity-repository)
-* [Building a Singularity Image file to Run HCP Pipelines](#3-building-a-singularity-image-file-to-run-hcp-pipelines)
+* [Modifying the Singularity Recipe File](#3-modifying-the-singularity-recipe-file)
+* [Building a Singularity Image file to Run HCP Pipelines](#4-building-a-singularity-image-file-to-run-hcp-pipelines)
 
 
 # 1. Installing Singularity
@@ -103,6 +104,15 @@ There are some files that are required in order to run the [HCP Pipelines][HCPpi
 cannot be distributed as part of a Singularity container. You will have to get or generate
 those files yourself, place them in a known location on your system before building a Singularity
 image, and modify the Singularity Recipe file to reflect the location of those files.
+
+The first of these files that cannot be distributed is the file that contains the gradient distortion
+coefficients for your scanner. This information in that file is considered to be proprietary
+information owned by the scanner manufacturer. Therefore, we cannot provide that information as
+part of an already created Singularity container. You will need to obtain the gradient distortion
+coefficients file either from your scanner manufacturer or from the scanner control computer itself.
+For example, on Siemens scanners, the gradient coefficients files is usually available at
+`C:\MedCom\MriSiteData\GradientCoil\coeff.grad`.
+
 
 
 
