@@ -16,6 +16,7 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 
 # 1. Installing Singularity
+Back to [Table of Contents](#table-of-contents)
 
 See [Singularity Quick Start Installation][SingularityQuickStartInstallation] for further information.
 
@@ -64,9 +65,8 @@ $ singularity --version
 2.5.2-dist
 ```
 
-Back to [Table of Contents](#table-of-contents)
-
 # 2. Getting the HCP Pipelines Singularity repository
+Back to [Table of Contents](#table-of-contents)
 
 ## 2a. Using Git
 
@@ -96,9 +96,8 @@ HCPpipelinesSingularity-master/version.txt
 $ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
 ```
 
-Back to [Table of Contents](#table-of-contents)
-
 # 3. Modifying the Singularity Recipe File
+Back to [Table of Contents](#table-of-contents)
 
 There are some files that are required in order to run the [HCP Pipelines][HCPpipelines] that
 cannot be distributed as part of a Singularity container. You will have to get or generate
@@ -119,6 +118,7 @@ For example, on Siemens scanners, the gradient coefficients files is usually ava
 Back to [Table of Contents](#table-of-contents)
 
 # 4. Building a Singularity Image file to Run HCP Pipelines
+Back to [Table of Contents](#table-of-contents)
 
 ```
 $ cd HCPpipelinesSingularity
@@ -127,7 +127,6 @@ $ singularity build HCPprocessPipelines.img HCPprocessPipelines
 ```
 
 Back to [Table of Contents](#table-of-contents)
-
 <!-- References -->
 [WUSTL]: http://www.wustl.edu
 [CCF]: http://www.humanconnectome.org
