@@ -121,7 +121,8 @@ and place any number of gradient coefficient files in that directory. This is so
 Singularity container that supports running HCP Pipelines on data collected from a number of different
 scanners.
 
-Create a directory on the system on which you will build the Singularity container (e.g. `${HOME}/gradient_coefficient_files`)
+* Create a directory on the system on which you will build the Singularity container (e.g. `${HOME}/gradient_coefficient_files`).
+* Copy
 
 
 
