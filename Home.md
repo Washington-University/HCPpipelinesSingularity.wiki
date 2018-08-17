@@ -20,8 +20,10 @@ See [Singularity Quick Start Installation][SingularityQuickStartInstallation] fo
 
 ## 1a. Debian, Ubuntu
 
+The following steps have been testing on Ubuntu 16.04 LTS
+
 ```
-sudo apt-get install build-essential
+$ sudo apt-get install build-essential libarchive-dev
 
 $ wget https://github.com/singularityware/singularity/releases/download/2.5.2/singularity-2.5.2.tar.gz
 $ tar xvf singularity-2.5.2.tar.gz
