@@ -122,7 +122,7 @@ Singularity container that supports running HCP Pipelines on data collected from
 scanners.
 
 * Create a directory on the system on which you will build the Singularity container (e.g. `${HOME}/gradient_coefficient_files`).
-* Copy
+* Copy your 
 
 
 
