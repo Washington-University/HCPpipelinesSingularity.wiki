@@ -130,8 +130,6 @@ Create a directory on the system on which you will build the Singularity contain
 
 
 
-Back to [Table of Contents](#table-of-contents)
-
 # 4. Building a Singularity Image file to Run HCP Pipelines
 Back to [Table of Contents](#table-of-contents)
 
