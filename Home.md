@@ -77,7 +77,7 @@ git clone https://github.com/Washington-University/HCPpipelinesSingularity.git
 
 ## 2b. Using `wget`
 
-If you do not have or do not care to use [`git`][git], then you can use the following technique to get a copy of the current latest code in the `master` branch of the repository. This will not allow
+If you don't have or don't care to use [`git`][git], then you can use the following technique to get a copy of the current latest code in the `master` branch of the repository. This will not allow
 you to interact with the repository (e.g. check out branches, make and commit modifications, etc.) via `git`.
 
 ```
@@ -97,7 +97,18 @@ $ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
 
 Back to [Table of Contents](#table-of-contents)
 
-# 3. Building a Singularity Image file to Run HCP Pipelines
+# 3. Modifying the Singularity Recipe File
+
+There are some files that are required in order to run the [HCP Pipelines][HCPpipelines] that
+cannot be distributed as part of a Singularity container. You will have to get or generate
+those files yourself, place them in a known location on your system before building a Singularity
+image, and modify the Singularity Recipe file to reflect the location of those files.
+
+
+
+Back to [Table of Contents](#table-of-contents)
+
+# 4. Building a Singularity Image file to Run HCP Pipelines
 
 ```
 $ cd HCPpipelinesSingularity
