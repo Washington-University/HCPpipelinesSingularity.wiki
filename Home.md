@@ -202,7 +202,21 @@ $ sudo singularity build HCPprocessPipelines.img HCPprocessPipelines
 ```
 
 There should be quite a lot of text feedback from the `singularity` command as it builds
-the Singularity container image based on the recipe file.
+the Singularity container image based on the recipe file. This process is analogous to
+installing an operating system (CentOS 7) and all the required software for running
+the HCP Pipelines on a new computer. This process can take an hour or more.
+
+If you are building the Singularity container image on an Ubuntu system, you may see
+fairly early in the textual feedback some warning messages similar to the following:
+
+```
+WARNING: Warning reading tar header: Ignoring malformed pax extended attribute
+WARNING: Warning reading tar header: Ignoring malformed pax extended attribute
+WARNING: Warning reading tar header: Ignoring malformed pax extended attribute
+```
+
+Note that these warnings do not affect the output. See https://github.com/singularityware/singularity/issues/1669
+for further information.
 
 
 
