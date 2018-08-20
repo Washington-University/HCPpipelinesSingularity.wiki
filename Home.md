@@ -159,6 +159,14 @@ that you build.
      That is, substitute the location in which your gradient coefficients files reside for
 	 `/home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/*`
 
+	 For example: `/home/tbb/gradient_coefficients_files/*`
+
+For example:
+
+```
+/home/tbb/gradient_coefficients_files/* /export/HCP/gradient_coefficient_files/
+```
+
 *FreeSurfer License file*
 
 Another file which we can not build in to a Singularity container for distribution nor specify a known
