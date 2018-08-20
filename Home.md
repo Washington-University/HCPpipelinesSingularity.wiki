@@ -134,7 +134,7 @@ that you build.
    Note that the system on which you will build the Singularity container does not need to be the same
    one on which you actually run the processing.
   
-#. Copy your gradient distortion coefficients files into that directory.
+1. Copy your gradient distortion coefficients files into that directory.
 
    e.g. `cp *.grad ${HOME}/gradient_coefficients_files`
 
