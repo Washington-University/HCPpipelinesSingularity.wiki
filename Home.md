@@ -109,25 +109,51 @@ to reflect the location of those files.
 The first of these files that cannot be distributed is the file that contains the gradient distortion
 coefficients for your scanner. The information in that file is considered to be proprietary
 information owned by the scanner manufacturer. Therefore, we cannot provide that information as
-part of an already created Singularity container. Also, being proprietary information, the file
-for your scanner is not available for general download from a known site. Therefore, you will need
-to obtain the gradient distortion coefficients file either from your scanner manufacturer or from
-the scanner control computer itself. For example, on Siemens scanners, the gradient coefficients file
-is usually available at `C:\MedCom\MriSiteData\GradientCoil\coeff.grad`.
+part of an already created Singularity container.
+
+Also, because this is proprietary information, gradient coefficients files cannot be made
+available for general download from a known site. Therefore, we cannot simply put a reference
+to a known download site in the Sigularity recipe file.
+
+You will need to obtain the gradient distortion coefficients file either from your scanner
+manufacturer or from the scanner control computer itself. For example, on Siemens scanners,
+the gradient coefficients file is usually available at `C:\MedCom\MriSiteData\GradientCoil\coeff.grad`.
 
 As it is currently written, the Singularity Recipe file in the [HCP Pipelines Singularity][HCPpipelinesSingularity]
 repository, `HCPprocessPipelines`, assumes that you will create a directory somewhere on your system
-and place any number of gradient coefficient files in that directory. This is so you can build one
-Singularity container that supports running HCP Pipelines on data collected from a number of different
-scanners.
+and place any number of gradient coefficients files in that directory. This is so you can build one
+Singularity container from the recipe file that supports running HCP Pipelines on data collected from
+a number of different scanners.
 
-* Create a directory on the system on which you will build the Singularity container (e.g. `${HOME}/gradient_coefficient_files`).
-* Copy your 
+Use the following steps to incorporate your gradient coefficients file(s) into the Singularity container
+that you build.
+
+#. Create a directory on the system on which you will build the Singularity container
+   (e.g. `${HOME}/gradient_coefficients_files`).
+
+   Note that the system on which you will build the Singularity container does not need to be the same
+   one on which you actually run the processing.
+  
+#. Copy your gradient distortion coefficients files into that directory.
+
+   e.g. `cp *.grad ${HOME}/gradient_coefficients_files`
+
+#. Edit the `HCPprocessPipelines` Singularity recipe file in your local copy of the [HCP Pipelines Singularity][HCPpipelinesSingularity]
+   repository.
+
+   * Find the `%files` section in the Singularity recipe file. It will look something like:
+
+   ```
+   %files      ##########  Need gradient_coefficient_files!!!  &&  freesurfer license key file from https://surfer.nmr.mgh.harvard.edu/fswiki/License
+   	   /home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/* /export/HCP/gradient_coefficient_files/
+	   /home/j/Downloads/xnat_pbs_jobs_container/license.txt /export/freesurfer_license/
+   ```	
+
+   
 
 
 
 
-: https://github.com/Washington-University/HCPpipelinesSingularity
 
 
 
