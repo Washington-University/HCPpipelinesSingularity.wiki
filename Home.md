@@ -143,11 +143,11 @@ that you build.
 
    * Find the `%files` section in the Singularity recipe file. It will look something like:
 
-   ```
-   %files      ##########  Need gradient_coefficient_files!!!  &&  freesurfer license key file from https://surfer.nmr.mgh.harvard.edu/fswiki/License
-   	   /home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/* /export/HCP/gradient_coefficient_files/
-	   /home/j/Downloads/xnat_pbs_jobs_container/license.txt /export/freesurfer_license/
-   ```	
+```
+%files      ##########  Need gradient_coefficient_files!!!  &&  freesurfer license key file from https://surfer.nmr.mgh.harvard.edu/fswiki/License
+    /home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/* /export/HCP/gradient_coefficient_files/
+    /home/j/Downloads/xnat_pbs_jobs_container/license.txt /export/freesurfer_license/
+```	
 
    
 
