@@ -106,6 +106,8 @@ to get or generate those files yourself, place them in a known location on your 
 building a Singularity container image from a recipe, and modify the Singularity Recipe file
 to reflect the location of those files.
 
+*Gradient Distortion Coefficients file*
+
 The first of these files that cannot be distributed is the file that contains the gradient distortion
 coefficients for your scanner. The information in that file is considered to be proprietary
 information owned by the scanner manufacturer. Therefore, we cannot provide that information as
