@@ -131,14 +131,14 @@ Use the following steps to incorporate your gradient coefficients file(s) into t
 that you build.
 
 1. Create a directory on the system on which you will build the Singularity container
-      (e.g. `${HOME}/gradient_coefficients_files`).
+      (e.g. `/home/tbb/gradient_coefficients_files`).
 
    Note that the system on which you will build the Singularity container does not need to be the same
    one on which you actually run the processing.
   
 1. Copy your gradient distortion coefficients files into that directory.
 
-   e.g. `cp *.grad ${HOME}/gradient_coefficients_files`
+   e.g. `cp *.grad /home/tbb/gradient_coefficients_files`
 
 1. Edit the `HCPprocessPipelines` Singularity recipe file in your local copy of the [HCP Pipelines Singularity][HCPpipelinesSingularity]
    repository.
@@ -165,6 +165,43 @@ Another file which we can not build in to a Singularity container for distributi
 download location into a Singularity recipe file is a FreeSurfer license file. This is a simple text
 file that you must obtain by visiting https://surfer.nmr.mgh.harvard.edu/fswiki/License. 
 
+On that page, you will find a link labeled "Follow this link to obtain a license key". Follow the link
+as instructed, and fill out the form with the requested information. When asked for your
+`Operating System/Platform:`, be sure to select `Linux/Intel`. The container will be effectively
+running CentOS/Linux, so you will be using the Linux version of FreeSurfer.
+
+Once you have filled out the form, select the `I AGREE` button to agree to the FreeSurfer license.
+You will be sent a FreeSurfer license file via email. The FreeSurfer license file is a simple
+text file attached to the email sent to you. It will likely be named `license.txt`.
+
+Save the `license.txt` file to a directory on your system (e.g. `/home/tbb/FreeSurferLicense/license.txt`).
+
+In the `%files` section of the Singularity recipe file, change the line that reads
+`/home/j/Downloads/xnat_pbs_jobs_container/license.txt /export/freesurfer_license/`.
+
+Substitute your license file location for `/home/j/Downloads/xnat_pbs_jobs_container/license.txt`.
+
+For example:
+
+```
+/home/tbb/FreeSurferLicense/license.txt /export/freesurfer_license/
+```
+
+
+
+
+
+
+
+
+
+
+emailed a 
+and 
+
+
+
+Be sure  and 
    
 
 
