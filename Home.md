@@ -192,10 +192,12 @@ Back to [Table of Contents](#table-of-contents)
 
 Save the above modifications to the `HCPprocessPipelines` Singularity recipe file, and then
 issue the following command while in the directory containing the `HCPprocessPipelines` Singularity
-recipe file to create the container image.
+recipe file to create the container image. Note, that you must either be the root user
+or be able to use the `sudo` command in order to build a Singularity container image from a
+Singularity recipe file.
 
 ```
-$ singularity build HCPprocessPipelines.img HCPprocessPipelines
+$ sudo singularity build HCPprocessPipelines.img HCPprocessPipelines
 
 ```
 
