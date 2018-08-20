@@ -144,10 +144,22 @@ that you build.
    * Find the `%files` section in the Singularity recipe file. It will look something like:
 
 ```
+
 %files      ##########  Need gradient_coefficient_files!!!  &&  freesurfer license key file from https://surfer.nmr.mgh.harvard.edu/fswiki/License
     /home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/* /export/HCP/gradient_coefficient_files/
     /home/j/Downloads/xnat_pbs_jobs_container/license.txt /export/freesurfer_license/
+
 ```	
+
+   * Change the `/home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/*` to point to where you
+     have placed your gradient coefficients files on your system.
+
+     That is, substitute the location in which your gradient coefficients files reside for
+	 `/home/j/Downloads/xnat_pbs_jobs_container/gradient_coefficient_files/*`
+
+Another file which we can not build in to a Singularity container for distribution nor specify a known
+download location into a Singularity recipe file is a FreeSurfer license file. This is a simple text
+file that you must obtain by visiting https://surfer.nmr.mgh.harvard.edu/fswiki/License. 
 
    
 
