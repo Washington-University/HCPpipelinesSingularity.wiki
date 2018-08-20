@@ -138,7 +138,7 @@ that you build.
 
    e.g. `cp *.grad ${HOME}/gradient_coefficients_files`
 
-#. Edit the `HCPprocessPipelines` Singularity recipe file in your local copy of the [HCP Pipelines Singularity][HCPpipelinesSingularity]
+1. Edit the `HCPprocessPipelines` Singularity recipe file in your local copy of the [HCP Pipelines Singularity][HCPpipelinesSingularity]
    repository.
 
    * Find the `%files` section in the Singularity recipe file. It will look something like:
