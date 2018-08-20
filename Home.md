@@ -128,7 +128,7 @@ a number of different scanners.
 Use the following steps to incorporate your gradient coefficients file(s) into the Singularity container
 that you build.
 
-   #. Create a directory on the system on which you will build the Singularity container
+   # Create a directory on the system on which you will build the Singularity container
       (e.g. `${HOME}/gradient_coefficients_files`).
 
    Note that the system on which you will build the Singularity container does not need to be the same
