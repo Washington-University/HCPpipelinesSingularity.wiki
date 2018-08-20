@@ -179,7 +179,7 @@ Save the `license.txt` file to a directory on your system (e.g. `/home/tbb/FreeS
 In the `%files` section of the Singularity recipe file, change the line that reads
 `/home/j/Downloads/xnat_pbs_jobs_container/license.txt /export/freesurfer_license/`.
 
-Substitute your license file location for `/home/j/Downloads/xnat_pbs_jobs_container/license.txt`.
+Substitute your license file location for `/home/j/Downloads/xnat_pbs_jobs_container/license.txt`
 
 For example:
 
@@ -187,34 +187,14 @@ For example:
 /home/tbb/FreeSurferLicense/license.txt /export/freesurfer_license/
 ```
 
-
-
-
-
-
-
-
-
-
-emailed a 
-and 
-
-
-
-Be sure  and 
-   
-
-
-
-
-
-
-
 # 4. Building a Singularity Image file to Run HCP Pipelines
 Back to [Table of Contents](#table-of-contents)
 
+Save the above modifications to the `HCPprocessPipelines` Singularity recipe file, and then
+issue the following command while in the directory containing the `HCPprocessPipelines` Singularity
+recipe file to create the container image.
+
 ```
-$ cd HCPpipelinesSingularity
 $ singularity build HCPprocessPipelines.img HCPprocessPipelines
 
 ```
