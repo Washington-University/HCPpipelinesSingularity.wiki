@@ -207,7 +207,6 @@ Singularity recipe file.
 
 ```
 $ sudo singularity build HCPprocessPipelines.img HCPprocessPipelines
-
 ```
 
 There should be quite a lot of text feedback from the `singularity` command as it builds
