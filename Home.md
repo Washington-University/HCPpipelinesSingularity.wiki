@@ -245,11 +245,21 @@ Back to [Table of Contents](#table-of-contents)
 ```
 e.g.
 ```
-	$ singularity help --app StructuralPreprocessing
-	
+	$ singularity help --app StructuralPreprocessing	
 ```
 
+## 5c. Examining the contents of your container
 
+```
+	$ singularity shell HCPprocessPipelines.img
+	...
+	Singularity HCPprocessPipelines.img:~/projects/HCPpipelinesSingularity> cd /export/freesurfer-6.0
+	Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> ls
+	...
+	*This is where FreeSurfer 6.0 is installed on the container "machine".*
+	...
+	
+	
 
 
 
