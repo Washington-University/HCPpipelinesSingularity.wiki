@@ -240,8 +240,8 @@ StructuralPreprocessingCheck
 
 ## 5b. Getting help for one of the apps
 <pre>
-$ singularity help --app <i><app-name></i> HCPprocessPipelines.img
-<pre>
+$ singularity help --app <i>&lt;app-name&gt;</i> HCPprocessPipelines.img
+</pre>
 e.g.
 ```
 $ singularity help --app StructuralPreprocessing HCPprocessPipelines.img
