@@ -256,7 +256,7 @@ e.g.
 	Singularity HCPprocessPipelines.img:~/projects/HCPpipelinesSingularity> cd /export/freesurfer-6.0
 	Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> ls
 	...
-	*This is where FreeSurfer 6.0 is installed on the container "machine".*
+	<i>This is where FreeSurfer 6.0 is installed on the container "machine".</i>
 	...
 	
 	
