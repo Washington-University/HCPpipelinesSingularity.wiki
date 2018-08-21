@@ -256,13 +256,13 @@ Singularity HCPprocessPipelines.img:~/projects/HCPpipelinesSingularity> cd /expo
 Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> ls
 
 ...
-<i>This is where FreeSurfer 6.0 is installed on the container "machine".</i>
+	<i>This is where FreeSurfer 6.0 is installed on the container "machine".</i>
 ...
 
 Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> cat license.txt
 
 ...
-<i>This should show the contents of your FreeSurfer 6.0 license file.</i>
+	<i>This should show the contents of your FreeSurfer 6.0 license file.</i>
 ...
 
 Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> cd /export/HCP/Pipelines
