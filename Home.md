@@ -11,8 +11,9 @@ This is the place for documentation for using the [HCP Pipelines Singularity][HC
 
 * [Installing Singularity](#1-installing-singularity)
 * [Getting the HCP Pipelines Singularity repository](#2-getting-the-hcp-pipelines-singularity-repository)
-* [Modifying the Singularity Recipe File](#3-modifying-the-singularity-recipe-file)
-* [Building a Singularity Image file to Run HCP Pipelines](#4-building-a-singularity-image-file-to-run-hcp-pipelines)
+* [Modifying the Singularity recipe file](#3-modifying-the-singularity-recipe-file)
+* [Building a Singularity image file to run HCP Pipelines](#4-building-a-singularity-image-file-to-run-hcp-pipelines)
+* [Working with your Singularity image file](#5-working-with-your-singularity-image-file)
 
 
 # 1. Installing Singularity
@@ -96,14 +97,14 @@ HCPpipelinesSingularity-master/version.txt
 $ mv HCPpipelinesSingularity-master HCPpipelinesSingularity
 ```
 
-# 3. Modifying the Singularity Recipe File
+# 3. Modifying the Singularity recipe file
 Back to [Table of Contents](#table-of-contents)
 
 There are some files that are required in order to run the [HCP Pipelines][HCPpipelines] that
 cannot be distributed as part of a Singularity container or automatically retrieved from a known
 distribution location when the Singularity container is created from a recipe file. You will have
 to get or generate those files yourself, place them in a known location on your system before
-building a Singularity container image from a recipe, and modify the Singularity Recipe file
+building a Singularity container image from a recipe, and modify the Singularity recipe file
 to reflect the location of those files.
 
 *Gradient Distortion Coefficients file*
@@ -121,7 +122,7 @@ You will need to obtain the gradient distortion coefficients file either from yo
 manufacturer or from the scanner control computer itself. For example, on Siemens scanners,
 the gradient coefficients file is usually available at `C:\MedCom\MriSiteData\GradientCoil\coeff.grad`.
 
-As it is currently written, the Singularity Recipe file in the [HCP Pipelines Singularity][HCPpipelinesSingularity]
+As it is currently written, the Singularity recipe file in the [HCP Pipelines Singularity][HCPpipelinesSingularity]
 repository, `HCPprocessPipelines`, assumes that you will create a directory somewhere on your system
 and place any number of gradient coefficients files in that directory. This is so you can build one
 Singularity container from the recipe file that supports running HCP Pipelines on data collected from
@@ -195,7 +196,7 @@ For example:
 /home/tbb/FreeSurferLicense/license.txt /export/freesurfer_license/
 ```
 
-# 4. Building a Singularity Image file to Run HCP Pipelines
+# 4. Building a Singularity image file to run HCP Pipelines
 Back to [Table of Contents](#table-of-contents)
 
 Save the above modifications to the `HCPprocessPipelines` Singularity recipe file, and then
@@ -214,8 +215,7 @@ the Singularity container image based on the recipe file. This process is analog
 installing an operating system (CentOS 7) and all the required software for running
 the HCP Pipelines on a new computer. This process can take an hour or more.
 
-If you are building the Singularity container image on an Ubuntu system, you may see
-fairly early in the textual feedback some warning messages similar to the following:
+Fairly early in the textual feedback, you may see some warning messages similar to the following:
 
 ```
 WARNING: Warning reading tar header: Ignoring malformed pax extended attribute
@@ -225,6 +225,31 @@ WARNING: Warning reading tar header: Ignoring malformed pax extended attribute
 
 Note that these warnings do not affect the output. See https://github.com/singularityware/singularity/issues/1669
 for further information.
+
+# 5. Working with your Singularity image file 
+Back to [Table of Contents](#table-of-contents)
+
+## 5a. Listing the available apps within the container
+
+```
+	$ singularity apps HCPprocessPipelines.img
+	FunctionalPreprocessing
+	FunctionalPreprocessingCheck
+	StructuralPreprocessing
+	StructuralPreprocessingCheck
+```
+
+## 5b. Getting help for one of the apps
+```
+	$ singularity help --app <app-name> HCPprocessPipelines.img
+```
+e.g.
+```
+	$ singularity help --app StructuralPreprocessing
+	
+```
+
+
 
 
 
