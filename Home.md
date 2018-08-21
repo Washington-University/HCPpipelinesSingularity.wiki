@@ -239,12 +239,12 @@ StructuralPreprocessingCheck
 ```
 
 ## 5b. Getting help for one of the apps
-```
-$ singularity help --app <app-name> HCPprocessPipelines.img
-```
+<pre>
+$ singularity help --app <i><app-name></i> HCPprocessPipelines.img
+<pre>
 e.g.
 ```
-$ singularity help --app StructuralPreprocessing	
+$ singularity help --app StructuralPreprocessing HCPprocessPipelines.img
 ```
 
 ## 5c. Examining the contents of your container
