@@ -250,7 +250,7 @@ e.g.
 
 ## 5c. Examining the contents of your container
 
-```
+<pre>
 	$ singularity shell HCPprocessPipelines.img
 	...
 	Singularity HCPprocessPipelines.img:~/projects/HCPpipelinesSingularity> cd /export/freesurfer-6.0
@@ -258,6 +258,7 @@ e.g.
 	...
 	<i>This is where FreeSurfer 6.0 is installed on the container "machine".</i>
 	...
+</pre>
 	
 	
 
