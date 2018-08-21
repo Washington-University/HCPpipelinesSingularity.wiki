@@ -232,32 +232,32 @@ Back to [Table of Contents](#table-of-contents)
 ## 5a. Listing the available apps within the container
 
 ```
-	$ singularity apps HCPprocessPipelines.img
-	FunctionalPreprocessing
-	FunctionalPreprocessingCheck
-	StructuralPreprocessing
-	StructuralPreprocessingCheck
+$ singularity apps HCPprocessPipelines.img
+FunctionalPreprocessing
+FunctionalPreprocessingCheck
+StructuralPreprocessing
+StructuralPreprocessingCheck
 ```
 
 ## 5b. Getting help for one of the apps
 ```
-	$ singularity help --app <app-name> HCPprocessPipelines.img
+$ singularity help --app <app-name> HCPprocessPipelines.img
 ```
 e.g.
 ```
-	$ singularity help --app StructuralPreprocessing	
+$ singularity help --app StructuralPreprocessing	
 ```
 
 ## 5c. Examining the contents of your container
 
 <pre>
-	$ singularity shell HCPprocessPipelines.img
-	...
-	Singularity HCPprocessPipelines.img:~/projects/HCPpipelinesSingularity> cd /export/freesurfer-6.0
-	Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> ls
-	...
-	<i>This is where FreeSurfer 6.0 is installed on the container "machine".</i>
-	...
+$ singularity shell HCPprocessPipelines.img
+...
+Singularity HCPprocessPipelines.img:~/projects/HCPpipelinesSingularity> cd /export/freesurfer-6.0
+Singularity HCPprocessPipelines.img:/export/freesurfer-6.0> ls
+...
+<i>This is where FreeSurfer 6.0 is installed on the container "machine".</i>
+...
 </pre>
 	
 	
